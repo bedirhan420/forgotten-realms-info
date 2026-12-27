@@ -76,8 +76,9 @@ main:focus{outline:0}
 @media(max-width:560px){.marka span{display:none}}
 
 /* mühür */
-.muhur{flex:none;width:40px;height:40px;color:light-dark(var(--r),color-mix(in oklab,var(--r),#fff 52%))}
+.muhur{flex:none;width:44px;height:44px;color:light-dark(var(--r),color-mix(in oklab,var(--r),#fff 52%))}
 .muhur.buyuk{width:92px;height:92px}
+.muhur .cer{opacity:.55}
 img.muhur{object-fit:cover;object-position:50% 20%;border-radius:3px}
 .satir img.muhur{width:64px;height:80px}
 .portre{flex:none;margin:0;max-width:min(300px,42vw)}
@@ -272,3 +273,9 @@ img.muhur{object-fit:cover;object-position:50% 20%;border-radius:3px}
 .alt{margin-top:84px;border-top:1px solid var(--cizgi);background:var(--zemin2);padding:28px clamp(16px,3.5vw,40px) 40px;font-size:14px;color:var(--soluk)}
 .alt p{max-width:88ch;margin:0 auto 8px}.alt a{color:inherit}
 .alt.yok{display:none}
+
+/* simge açıklamaları */
+.simb{padding-top:36px}.simb h2{font-size:32px}.simb>p{color:var(--soluk);font-size:15px}
+.simb ul{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:0 32px}
+.simb li{display:flex;gap:14px;align-items:center;padding:12px 0;border-top:1px solid var(--cizgi)}
+.simb li b,.simb li span{display:block}.simb li span{font-size:14px;line-height:1.4;color:var(--soluk)}

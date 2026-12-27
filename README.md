@@ -47,6 +47,7 @@ Bir bölümde her satırı `|` ile başlatırsanız tablo olur; ilk satır başl
 | --- | --- |
 | `app.js` | yönlendirme, arama, listeler, madde sayfaları, otomatik bağlantılar |
 | `harita.js` | Faerûn çizimi |
+| `simgeler.js` | madde simgeleri: çerçeve bölümü, çizim türü gösterir; `OZEL` listesinden değiştirilir |
 | `araclar.js` | harita, soy ağacı, hükümdarlar ve takvim sayfaları |
 | `data/soylar.json`, `data/hukumdarlar.json`, `data/bilgiler.json` | elle düzenlenen veriler |
 | `vendor-dagre.min.js` | ağaç yerleşimi, [dagre](https://github.com/dagrejs/dagre) (MIT) |
@@ -61,7 +62,7 @@ Bir bölümde her satırı `|` ile başlatırsanız tablo olur; ilk satır başl
 { "elminster": { "cizer": "Çizerin adı", "kaynak": "https://..." } }
 ```
 
-3. `python3 build.py` çalıştırın. Görsel madde sayfasında, listelerde ve aramada görünür; görseli olmayan madde mührünü korur.
+3. `python3 build.py` çalıştırın. Görsel madde sayfasında, listelerde ve aramada görünür; görseli olmayan maddede simge kalır.
 
 Hayran çizimleri için çizerden izin alın.
 

@@ -46,18 +46,12 @@ const OYUN = new Set(["siniflar", "kurallar"]);
 const KURAL = { "Zırh Sınıfı": "zirh-sinifi", "AC": "zirh-sinifi", "DC": "zorluk-derecesi", "yetkinlik bonusu": "yetkinlik", "yetkinlik bonusunu": "yetkinlik", "yetkinlik bonusunuzu": "yetkinlik", "avantaj": "avantaj", "dezavantaj": "avantaj", "konsantrasyon": "konsantrasyon", "Konsantrasyon": "konsantrasyon", "kurtarma atışı": "kurtarma", "Kurtarma atışı": "kurtarma", "büyü yuvası": "buyu-yuvalari", "Yaban Biçimi": "druid", "uzun dinlenmede": "dinlenme", "kısa dinlenmede": "dinlenme", "kısa dinlenme": "dinlenme", "fırsat saldırısı": "tur", "bonus aksiyon": "tur", "bonus aksiyonla": "tur", "Bonus aksiyonla": "tur", "feat": "featler", "inisiyatif": "inisiyatif", "İnisiyatifte": "inisiyatif", "Beceriler": "beceriler", "beceri": "beceriler", "kritik vuruşa": "saldiri", "direnç": "saldiri", "DM": "dm", "d20": "zarlar", "silah ustalığı": "silah-ustaligi", "Silah Ustalığı": "silah-ustaligi", "Tanrılar": null, "Karakter": null };
 const uygun = (h, m) => h && h !== m && (!OYUN.has(h._t) || (m && OYUN.has(m._t)));
 
-// Her madde için kimliğinden türetilen, değişmeyen bir yıldız mührü
+// Görseli olan maddede görsel, olmayanda anlamlı simge (simgeler.js)
 function muhur(m, buyuk) {
   if (m.gorsel && !buyuk) return `<img class="muhur" src="${m.gorsel.src}" alt="" loading="lazy">`;
-  let h = 2166136261; for (const c of m.id + m._t) h = Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0;
-  const n = 5 + h % 7, ad = Math.max(2, Math.min(Math.floor((n - 1) / 2), 2 + (h >>> 5) % 4)), don = (h >>> 9) % 60;
-  const p = (r, i) => { const a = (don + i * 360 / n) * Math.PI / 180; return `${(24 + r * Math.cos(a)).toFixed(1)} ${(24 + r * Math.sin(a)).toFixed(1)}`; };
-  let y = ""; for (let i = 0; i < n; i++) y += `M${p(16, i)}L${p(16, i + ad)}`;
-  const nk = Array.from({ length: n }, (_, i) => { const [x, Y] = p(20.5, i + ((h >>> 14) % 2) / 2).split(" "); return `<circle cx="${x}" cy="${Y}" r="1.5" fill="currentColor" stroke="none"/>`; }).join("");
-  return `<svg class="muhur${buyuk ? " buyuk" : ""}" style="--r:${BOLUM[m._t].renk}" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="${16 + (h >>> 18) % 2 * 7}"/><path d="${y}"/>${nk}</svg>`;
+  const c = cizimSec(m); return simge(m._t, c, buyuk, CIZIM[c][0]);
 }
-
-// Madde başındaki görsel; yoksa mühür
+// Madde başındaki görsel; yoksa simge
 function portre(m) {
   const g = m.gorsel; if (!g) return muhur(m, true);
   const c = g.cizer ? `Çizen: ${g.kaynak ? `<a href="${esc(g.kaynak)}">${esc(g.cizer)}</a>` : esc(g.cizer)}` : g.kaynak ? `<a href="${esc(g.kaynak)}">Görselin kaynağı</a>` : "";
@@ -230,6 +224,7 @@ function yon() {
   else if (a === "harita") { baslik("Harita"); sayfaHarita(id); }
   else if (a === "soylar") { baslik("Soy ağaçları"); sayfaSoy(id); }
   else if (a === "hukumdarlar") { baslik("Hükümdarlar"); sayfaHukumdar(); }
+  else if (a === "simgeler") { baslik("Simgeler"); sayfaSimgeler(); }
   else if (a === "takvim") { baslik("Harptos takvimi"); sayfaTakvim(); }
   else if (BOLUM[a] && !id) { baslik(BOLUM[a].ad); liste(a); }
   else if (BY[a]?.[id]) { baslik(BY[a][id].ad); madde(BY[a][id]); }
