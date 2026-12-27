@@ -2,7 +2,7 @@
 
 Dungeons & Dragons'ın Forgotten Realms (Unutulmuş Diyarlar) evreni ve Faerûn kıtası için tamamen Türkçe, etkileşimli bir ansiklopedi. [middle-earth-info](https://github.com/bedirhan420/middle-earth-info) projesinin kardeşidir.
 
-- **335 madde:** kişiler, tanrılar, halklar, yerler, örgütler, olaylar, eserler, yaratıklar ve kavramlar. Metinlerdeki adlar kendiliğinden ilgili maddeye bağlanır; her maddede onu anan öteki maddeler listelenir.
+- **338 madde:** kişiler, tanrılar, halklar, yerler, örgütler, olaylar, eserler, yaratıklar ve kavramlar. Metinlerdeki adlar kendiliğinden ilgili maddeye bağlanır; her maddede onu anan öteki maddeler listelenir.
 - **Harita:** yakınlaştırılabilen şematik Faerûn çizimi, 70 yer ve üzerinde geçen olaylar.
 - **Soy ağaçları:** tanrı aileleri, Do'Urden ve Baenre haneleri, Yedi Kız Kardeş, Obarskyr, Battlehammer, Bhaal'ın çocukları, Tanthul.
 - **Hükümdarlar:** Cormyr, Waterdeep, Mithral Hall, Thay ve başka makamların listeleri.

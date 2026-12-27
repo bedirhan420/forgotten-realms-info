@@ -95,9 +95,27 @@ Bryn Shander, Targos, Bremen, Lonelywood, Termalaine, Caer-Konig, Caer-Dineval, 
 Harita: 262,256,kale
 Bölge: Kuzey Karanlıkaltı
 Yönetim: Bruenor Battlehammer
-Eski cüce imparatorluğu Delzoun'un efsane kenti. Ocaklarını, derinlerde hapsedilmiş bir ateş ilkseli olan Maegera besler; bu ateşle dövülen silahlar başka hiçbir yerde yapılamaz.
+Eski cüce imparatorluğu Delzoun'un görkemli kenti ve cüce türkülerinin kayıp cenneti. Yer altındaki kapısını bulmak yüzyıllarca bir atasözüydü: olmayacak işe "Gauntlgrym'i aramak" denirdi.
 
-Yüzyıllarca kayıp sayıldı. VH 1451'de zincirleri gevşeyen Maegera'nın öfkesi Neverwinter'ı yok etti. Bir süre Menzoberranzan drowları orada Q'Xorlarrin adıyla bir kent kurdu, ardından Bruenor cüceleriyle geri aldı.
+## Ateşin kalbi
+Kentin derinliklerinde Maegera adlı bir ateş ilkseli uyur. Tanrılarla ilksellerin savaşından yorulmuş, soydaşları Abeir'e giderken burada kalmıştı. Cüceler onu elf büyüsü ve su elementalleriyle bir çukura bağladı, soluğunu da ocaklarına yönelttiler. Büyük Ocak'ta dövülen silahlar bu yüzden başka hiçbir yerde yapılamaz.
+
+Bağın öteki ucu Luskan'daki Sihir Kulesi'ydi: kulenin denize uzanan kökleri suyu kente taşırdı. İki yapıdan biri yıkılınca ötekinin de tehlikeye gireceğini çok az kişi biliyordu.
+
+## Yükseliş ve ilk kayboluş
+Kent cücelerin yanında insanları, elfleri ve gnomları da barındırdı. Kimin için kurulduğu bile tartışmalıdır: bir anlatıya göre Delzoun'un eski başkentiydi, bir başkasına göre cüceler onu Illusklu insanlar için VH −335'te yapmaya başladı. VH −111'de Kuzey'i yakıp geçen ork sürüleri kenti düşürdü; Delzoun da on yıl kadar sonra yıkıldı.
+
+## Bin yıllık sessizlik
+VH 141 dolaylarında Illusk'tan gelen insanlar kente yeniden yerleşti, ama yalnızca on iki yıl dayanabildi. Kurtadamlar ve zihin yarıcılar VH 153'te salonları ele geçirdi. Sonraki bin yılda illitidler derinlerde yaşarken üst salonları tuzaklar ve ölen cücelerin hayaletleri bekledi.
+
+## Maegera uyanıyor
+VH 1451'de Dahlia, Szass Tam adına Jarlaxle ile cüce Athrogate'i kandırıp kente soktu. Bağ gevşedi, Hotenow patladı ve Neverwinter yok oldu. On yıl kadar sonra Bruenor ile Drizzt ilkseli yeniden bağlamak için indi. Bruenor aradığı kenti sonunda buldu ve orada öldü.
+
+## Q'Xorlarrin
+Ocağın değerini anlayan Menzoberranzan'ın Xorlarrin Hanesi salonlara yerleşip kentine Q'Xorlarrin adını verdi. Drow demircileri Büyük Ocak'ta efsanevi silahlar dövdü, bunlardan ikisi Tiago Baenre için yapılmıştı.
+
+## Yeniden cücelerin
+İkinci hayatında Bruenor, Gümüş Hudutlar Savaşı'ndan sonra Kuzey'in cücelerini tek sancak altında toplayıp kenti geri aldı ve kralı oldu. Maegera'nın bağını kalıcı kılmak için Sihir Kulesi'nin yeniden yapılması gerekiyordu. Böylece cüceler, elfler ve hatta drowlar aynı işte çalıştı.
 
 @ candlekeep | Candlekeep | Mum Kalesi | Kaleler ve cüce yurtları
 Harita: 262,502,kale
@@ -424,9 +442,28 @@ Harita: 566,196,harabe
 Bölge: Anauroch
 Kuruluş: VH −3859
 Yıkılış: VH −339
-İnsanlığın büyüde ulaştığı en yüksek ve en tehlikeli nokta. Balıkçı köylerinin birleşmesiyle başladı; Nether Tomarları'nın bulunmasıyla birkaç yüzyılda dünyanın efendisi oldu. Arkanistler dağların tepesini kesip ters çevirdi, bunların üzerine kentler kurdu ve mythallar denen aygıtlarla havada tuttu.
+İnsanlığın büyüde ulaştığı en yüksek ve en tehlikeli nokta. Balıkçı köylerinden doğdu, göklerde yaşayan kentler kurdu ve üç bin beş yüz yıl sonra tek bir adamın tek bir büyüsüyle yere çakıldı.
 
-Yeryüzünde kalanların açlığı pek umursanmadı. Phaerimm denen yeraltı yaratıkları toprağın yaşamını emmeye başlayınca imparatorluk çatladı, Karsus'un deliliği ise onu düşürdü. Yalnızca Mystra'nın yakaladığı üç kent yavaşça yere indi.
+## Yedi köyden bir ülkeye
+VH −3859'da Dar Deniz'in güneyindeki yedi balıkçı köyü ork baskınlarına karşı Seventon adıyla birleşti. Birkaç yıl sonra şaman kral Nether ülkeye kendi adını verdi. Komşu Eaerlann'ın elfleri insanlara ilk büyü derslerini öğretti; hocaların sabrı öğrencilerin hırsına yetişemedi.
+
+## Nether Tomarları
+VH −3533'te Aryvandaar yıkıntılarında Nether Tomarları bulundu. Büyünün temel yasalarını anlatan bu altın yapraklar birkaç kuşakta her şeyi değiştirdi. Büyücüler kendilerine arkanist demeye, büyüyü bir yetenek değil bir bilim saymaya başladı.
+
+## Mythallar ve ilk uçan kent
+VH −3315'te doğan Ioulaum, yaklaşık üç yüz yaşındayken ilk mythallar'ı yaptı. Bu dev kristal küreler, çevrelerindeki eşyaları doğrudan ham büyüyle besliyordu; böylece büyülü eşya yapmak ucuzladı. VH −2954'te Ioulaum bir dağın tepesini kesip ters çevirdi ve düz yüzüne bir kent kurdu. Xinlenal, onlarcasının ilkiydi.
+
+## Yukarıdakiler ve aşağıdakiler
+Uçan kentler ülkeyi ikiye böldü. Yüksek Netheril'de arkanistler yaşar, birbirleriyle buluşta ve gösterişte yarışırdı. Alçak Netheril'in çiftçileri ise gölgeleri tarlalarından geçen kentleri doyurur, karşılığında pek az şey alırdı. VH −2207'de başladığı kabul edilen Altın Çağ, bu düzenin hem en parlak hem en adaletsiz dönemidir.
+
+## Topraktan gelen ölüm
+Kentlerin büyüsü yer altındaki phaerimmleri zehirliyordu. Onlar da karşılık olarak toprağın yaşamını emmeye başladı. Ekinler sarardı, göller çekildi, kum ilerledi. Çoğu arkanist sorunun ne olduğunu bile anlamadı; anlayanların bir kısmı kentlerini alıp gitti, Ioulaum da ortadan kayboldu.
+
+## Düşüş
+VH −339'da Karsus çareyi tanrı olmakta aradı. Karsus'un Deliliği denen o anda büyü durdu ve gökteki kentler taş gibi düştü. Mystra yalnızca üçünü tutup yere indirebildi. Shade ise büyüden hemen önce Gölge Düzlemi'ne kaçmıştı.
+
+## Geride kalanlar
+Kurtulanlar çölün kıyısında Anauria, Asram ve Hlondath adlı üç ülke kurdu; kum birkaç yüzyıl içinde onları da yuttu. Güneye kaçanlar Halruaa'yı doğurdu. VH 1372'de dönen Shade imparatorluğu diriltmeye çalıştı ve bir yüzyıl sonra ilkiyle aynı biçimde, gökten düşerek son buldu.
 
 @ hellgate-keep | Hellgate Keep | Cehennem Kapısı Kalesi | Yıkıntılar ve kayıp yerler
 Harita: 402,286,harabe

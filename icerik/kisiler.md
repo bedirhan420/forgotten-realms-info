@@ -541,3 +541,19 @@ Sınıf: Büyücü
 Bağlılık: Harpers
 Yurt: Candlekeep
 Bhaal'a kurban edilmek üzere olan bir bebeği tapınaktan kaçırıp Candlekeep'in duvarları ardında büyüten bilge. Sarevok'un pususunda, evlatlığına kaçacak zamanı kazandırarak öldü. Kahramanlık hikâyelerinde az yer tutar, ama Kılıç Sahili'nin kaderi onun merhametinde düğümlenir.
+
+@ zariel | Zariel | Avernus'un Başdüşesi | Kötüler ve gri karakterler
+Irk: Başşeytan (düşmüş melek)
+Bağlılık: Asmodeus
+Yurt: Avernus
+Kan Savaşı'nı göklerden izlemeye dayanamayan melek. Elturel'in atlılarını yanına alıp iblislerle dövüşmek için Avernus'a indi, ordusu yenildi, kendisi de düştü.
+
+Asmodeus ona öldürme yetkisi ve sonsuz bir ordu verdi; karşılığında meleğin geri kalan her şeyini aldı. Bugün Dokuz Cehennem'in ilk katını yönetir ve ölümlüleri de savaşın yakıtı sayar. Elturel'in Avernus'a çekilmesi onun sözleşmesiydi, Karlach'ı on yıl boyunca dövüştüren de odur. Eski kılıcının hâlâ onun içindeki iyiliği taşıdığı ve bir gün geri dönebileceği anlatılır.
+
+@ mephistopheles | Mephistopheles | Cania'nın Efendisi, Soğuk Lord | Kötüler ve gri karakterler
+Irk: Başşeytan
+Sınıf: Büyücü
+Yurt: Cania
+Dokuz Cehennem'in sekizinci katını yöneten başbüyücü. Kibar, buluşçu ve öfkesini gizleyemeyecek kadar kibirlidir. Asmodeus'un tahtını istediğini saklamaz; efendisi de onu, düşmanı göz önünde tutmak için yanında bulundurur.
+
+Cehennem ateşini büyüye işleyip mezheplerine dağıtarak gücünü Faerûn'a taşıdı. Cambion Raphael oğludur ve babasına benzemekten nefret eder. Karsus'un Tacı onun hazinesinden çalındı; Cazador'un binlerce ruha karşılık yükselme sözleşmesinin öteki imzası da onundur.

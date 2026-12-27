@@ -33,7 +33,37 @@ Maddi dünyanın ötesindeki gerçeklikler. En yakınları iki aynadır: her şe
 Elysium iyilerin, Dokuz Cehennem yasalı kötülüğün, Abis kaosun yurdudur. Eski bilgeler bunları bir ağacın dalları, yenileri bir çarkın kolları gibi çizer; ikisi de aynı yere varır.
 
 @ dokuz-cehennem | Dokuz Cehennem | Baator | Dünya ve düzlemler
-Şeytanların üst üste dokuz katlı yurdu. En üstte savaş alanı Avernus vardır, en altta Asmodeus'un tahtının bulunduğu Nessus. Burada her şeyin bir sözleşmesi, her sözleşmenin bir boşluğu olur. Avernus'u bir zamanlar melek olan Zariel yönetir; amacı iblisleri sonsuza dek yenmektir.
+Şeytanların üst üste dokuz katlı yurdu. Kaosla beslenen Abis'in tersine burada her şeyin bir rütbesi, bir sözleşmesi ve o sözleşmenin içinde bir boşluğu vardır. Katlar yukarıdan aşağı dizilir; her birini bir başşeytan yönetir ve toprak zamanla efendisinin huyuna benzer.
+
+## 1. Avernus
+Kızıl göğünden ateş topları yağan çorak savaş alanı. Kan Savaşı'nın cephesi burasıdır, çünkü ölülerin ırmağı Styx iblisleri bu kıyılara taşır. Yöneticisi, iblisleri kendi başına yenmek için göklerin buyruğunu çiğneyip düşen melek Zariel'dir. Ondan önce kat general Bel'in elindeydi. Tiamat'ın tutsak tutulduğu yer de buradadır.
+
+## 2. Dis
+Duvarları kızgın demirden, sokakları dokunanı yakan sonsuz kent. Efendisi Dispater, kendisine karşı kurulduğunu düşündüğü tuzaklardan korktuğu için demir kulesinden neredeyse hiç çıkmaz. Silah ve sır ticaretinin merkezidir; burada en pahalı mal bir başkasının zayıflığıdır.
+
+## 3. Minauros
+Asit yağmurunun altında çürüyen uçsuz bucaksız bataklık. Aynı adı taşıyan kent ağırlığı yüzünden yavaş yavaş çamura batar ve köleler onu durmadan yeniden kaldırır. Zincirlerle asılı Jangling Hiter de bu kattadır. Efendisi Mammon açgözlülüğün ta kendisidir: ölümlülerin mal hırsından doğan ruhları toplar.
+
+## 4. Phlegethos
+Yanardağlar ve lav ırmakları katı. Sönmüş bir kraterin içindeki obsidyen kent Abriymoch'u Belial ile kızı Fierna birlikte yönetir. Ortak taht Cehennem'de benzersizdir; ikisinin birbirini koruduğu mu yoksa birbirini kolladığı mı her sarayda ayrı anlatılır.
+
+## 5. Stygia
+Donmuş bir deniz ve üstünde yanan soğuk ateş. Efendisi Levistus, Asmodeus'un eşi Bensozia'yı öldürdüğü için dev bir buzdağına hapsedilmiştir. Kıpırdayamaz, ama düşünceleri dışarı ulaşır ve kaçacak yeri kalmamış insanlara tam son anda kurtuluş fısıldar.
+
+## 6. Malbolge
+Hiç bitmeyen, sürekli kayan bir yamaç. Katın önceki efendisi olan cadı Malagard burada korkunç biçimde öldü; söylenceye göre bugünkü tepeler onun kemikleri, göller ise kanıdır. Yerine Asmodeus'un kızı Glasya geçti. Yasayı bozmadan bükmekteki ustalığı babasını bile düşündürür.
+
+## 7. Maladomini
+Yarım bırakılmış ve terk edilmiş kentlerin katı. Sineklerin Efendisi Baalzebul kusursuz bir başkent ister, bitmeden beğenmez ve yenisine başlatır. Bir zamanlar bir melekti. Efendisine karşı kurduğu düzenin cezası olarak uzun süre dev bir sümüklüböcek bedeninde yaşadı.
+
+## 8. Cania
+Soluğun havada donduğu buzullar ülkesi. Mephistopheles buradaki kalesinde yasak büyüler üzerinde çalışır ve cehennem ateşini büyüye dönüştürmesiyle övünür. Dokuzuncu tahta en yakın oturan ve onu en açık isteyen odur. Karsus'un Tacı onun hazinesinden çalınmıştır; Raphael ise oğludur.
+
+## 9. Nessus
+Dipsiz uçurumlarla yarılmış son kat. Asmodeus kalesi Malsheem'den bütün katları yönetir. Kimi bilgelere göre görünen bedeni yalnızca bir yansımadır; asıl Asmodeus, dünyanın başlangıcında düştüğü yarığın dibinde yaralarının kapanmasını beklemektedir.
+
+## Ruhların yolu
+Sözleşme imzalayan ya da yasalı kötülük içinde ölen ruhlar buraya lemur denen biçimsiz bedenlerle gelir. Yükselmenin yolu hizmettir: lemurdan başlayan bir şeytan yüzyıllar sonra çukur iblisi bile olabilir, tek bir hatayla da başa dönebilir. Bir sözleşmeyi bozmanın en güvenilir yolu kılıç değil, onu yazandan daha dikkatli okumaktır.
 
 @ abis | Abis | The Abyss | Dünya ve düzlemler
 Sonsuz katlı kaos ve iblis yurdu. Her katı bir iblis lordunun düşüne benzer: Demogorgon'un kaynayan denizleri, Zuggtmoy'un mantar tarlaları, Orcus'un ölü kentleri. Lolth'un Örümcek Ağı Çukurları uzun süre altmış altıncı katıydı.

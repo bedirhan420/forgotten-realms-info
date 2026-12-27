@@ -3,6 +3,28 @@ Yıl: -31000
 Tarih: VH −31.000 dolayları
 Batrachilerin titanlarla savaşında salıverilen bir ilksel, Selûne'nin Gözyaşları'ndan parçaları dünyaya fırlattı. Gökten yağan kayalar denizleri taşırdı, iklimi değiştirdi. Kimine göre bu kayaların bir kısmı ejderha yumurtasıydı. Ao, tanrılarla ilksellerin dünyayı parçalamasını önlemek için onu ikiye ayırdı: Toril tanrılara, Abeir ilksellere kaldı.
 
+@ safak-cagi | Şafak Çağı | Dawn Age, Ejderhalar ve Devler Çağı | Kozmik olaylar
+Yıl: -30000
+Tarih: VH −30.000 ile −24.000 arası
+Taraflar: Ejderhalar, devler, son Yaratıcı Irklar
+Sonuç: Elf ve cüce çağının başlaması
+Yaratıcı Irkların çöküşüyle elflerin yükselişi arasındaki altı bin yıl. Tarihin yazılmadığı, yalnızca ejderha belleğinde ve dev kaya resimlerinde kaldığı bu dönemde dünya önce gökyüzünün, sonra dağların efendilerine aitti.
+
+## Önce ne vardı?
+Şafak Çağı'ndan önceki beş bin yıla Gök Gürültüsü Günleri denir. Sarrukh, batrachi ve aearee imparatorlukları birbiri ardına kuruldu ve yıkıldı. VH −31.000 dolaylarındaki Gözyaşı Düşüşü denizleri yerinden oynattı, iklimi değiştirdi ve eski düzenin belini kırdı. Ao'nun Toril ile Abeir'i ayırması da aynı felakete bağlanır.
+
+## Ejderhaların zamanı
+VH −30.000 dolaylarında ejderhalar, ayakta kalan son büyük güç olan kuş halkı aearee'nin kentlerine indi ve onları yok etti. Ardından kıta ejderha soyları arasında bölündü. Tek bir krallık kurmadılar: her büyük ejderha kendi av alanının hem tanrısı hem yasasıydı ve en çok birbirleriyle savaştılar.
+
+## Devlerin zamanı
+Dev tanrısı Annam'ın oğulları kuzeyde Ostoria'yı kurdu. Fırtına, bulut, ateş, don, taş ve tepe devleri tek bir taht altında yaşadı; bugünkü Ordning düzeni o günlerin gölgesidir. Dağlara oydukları yollar ve insan aklının ölçemediği salonlar hâlâ Kuzey'de durur.
+
+## Büyük çarpışma
+Devler büyüdükçe ejderhaların gökleri daraldı. Bin Yıl Savaşı denen kıyım VH −25.000 dolaylarında başladı ve iki tarafı da tüketti. Ostoria küçüle küçüle buzların altında kaldı, ejderhalar sayılarını bir daha toparlayamadı.
+
+## Yeni gelenler
+İki dev güç birbirini yerken geçitlerden başka halklar geçti. Elfler Feywild'dan küçük topluluklar hâlinde gelip ormanlara yerleşti, cüceler derin salonlarından yüzeye çıktı. Elflerin ejderhalara karşı en ağır silahı, onları dönem dönem çıldırtan Dracorage mitali oldu; etkisi VH 1373'teki Ejderhaların Öfkesi'ne kadar sürdü. VH −24.000 dolaylarında ilk elf krallıklarıyla birlikte yeni bir çağ açıldı.
+
 @ ejderha-dev-savasi | Bin Yıl Savaşı | Devler ve ejderhalar savaşı | Savaşlar
 Yıl: -25000
 Tarih: VH −25.000 dolayları
@@ -21,9 +43,31 @@ Yıl: -12000
 Tarih: VH −12.000 ile −9.000 arası
 Taraflar: Aryvandaar, Miyeritar, Ilythiir ve öteki elf krallıkları
 Sonuç: Drowların sürülmesi, elf birliğinin sonu
-Üç bin yıla yayılan beş savaş. Güneş elflerinin krallığı Aryvandaar, Miyeritar'ı topraklarına katmak isteyince başladı. VH −10.500'de Kara Felaket denen bir büyü fırtınası Miyeritar'ı öldürdü; oradan geriye Yüksek Bozkır kaldı.
+Üç bin yıla yayılan ve elf uygarlığını bir daha toparlanamayacak biçimde kıran beş savaş. Aynı halkın krallıkları arasında başladı, bir halkın yer altına sürülmesiyle doruğa ulaştı.
 
-Ilythiir'in karşılık olarak iblis lordlarına başvurması sonunda VH −10.000'de Corellon'un öfkesini getirdi ve koyu tenli elfler yer altına sürüldü. Yargılanan Aryvandaar da çöktü.
+## Kıvılcım
+Güneş elflerinin krallığı Aryvandaar'ı Vyshaan ailesi yönetiyordu. Aile, komşu Miyeritar'ın yöneticileriyle uzaktan akraba olduğunu öne sürerek iki tahtın birleşmesini istedi. Yüzyıllar süren görüşmeler sonuçsuz kalınca söz orduya geçti.
+
+## Birinci Taç Savaşı
+VH −12.000'de Aryvandaar, Miyeritar'a girdi. VH −11.800'de ülkeyi topraklarına kattı, ama kaleler ve klanlar direnmeyi sürdürdü. Tarafsız olduğunu açıklayan Illefarn kaçanları gizlice sakladı. Son direniş VH −11.300 dolaylarında kırıldı.
+
+## İkinci Taç Savaşı
+Güneydeki kara elf krallığı Ilythiir, Miyeritar'daki soydaşlarını savunduğunu söyleyerek komşusu Orishaar'a saldırdı. Öfke kısa sürede amacını aştı: birkaç küçük elf krallığı haritadan silindi. Ilythiir'in önderlerinin balor Wendonai aracılığıyla Lolth'un etkisine girmeye bu yıllarda başladığı anlatılır.
+
+## Üçüncü Taç Savaşı
+VH −10.900 dolaylarında Aryvandaar bu kez Shantel Othreier'e yürüdü. VH −10.700'deki Tanrılar Tiyatrosu Savaşı'nda iki ordu birbirini kırarken üzerlerine bir ork sürüsü çöktü ve yetmiş binden çok elf öldü. Üç yüzyıla yakın süren savaşın sonunda Aryvandaar kıtanın en büyük elf gücüydü.
+
+## Kara Felaket
+VH −10.500'de Miyeritar'ın üzerine aylarca dinmeyen, asitli ve büyülü bir fırtına çöktü. Fırtına dağıldığında orman da halkı da yoktu; geriye bugün Yüksek Bozkır denen çorak yayla kaldı. Herkes Aryvandaar'ın yüksek büyücülerini suçladı, ama kimse bunu kanıtlayamadı.
+
+## Dördüncü Taç Savaşı ve Sürgün
+Miyeritar'ın öcünü almak isteyen Ilythiir karanlık güçlere açıkça başvurdu ve ormanları halklarıyla birlikte yaktı. Öteki elfler sonunda Corellon'a yakardı. VH −10.000 dolaylarında kara elflerin bedenleri değişti, güneş onlara düşman oldu ve yer altına sürüldüler. Drowların tarihi burada başlar. Ceza, savaşa hiç katılmamış olanları da kapsadı.
+
+## Beşinci Taç Savaşı
+Yeni kurulan Elf Sarayı, savaşların asıl suçlusunun Vyshaan yönetimi olduğuna karar verdi. Aile yargılanmayı reddedip halkının üzerine yürüyünce son savaş çıktı. VH −9000'de Vyshaan yenildi, Aryvandaar dağıldı. Bugünkü Yüksek Orman'ın o topraklarda yeniden huzur bulması için elfler uzun süre oraya yerleşmedi.
+
+## Miras
+Elfler ormanlarını, sayılarını ve birbirlerine güvenlerini yitirdi. Boşalan topraklarda cüceler, sonra insanlar yükseldi. Aryvandaar'ın yıkıntılarında kalan Nether Tomarları ise binlerce yıl sonra insanların eline geçip bir başka gururlu imparatorluğu, Netheril'i doğurdu.
 
 @ netherilin-kurulusu | Netheril'in Kuruluşu | Balıkçı köylerinin birliği | Kuruluşlar
 Yıl: -3859
