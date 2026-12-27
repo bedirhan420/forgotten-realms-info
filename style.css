@@ -47,7 +47,10 @@ main:focus{outline:0}
 /* üst çubuk */
 .ust{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:8px 18px;padding:9px clamp(16px,3vw,32px);background:var(--zemin);border-bottom:1px solid var(--cizgi)}
 .marka{display:flex;align-items:center;gap:7px;color:var(--yazi);text-decoration:none;font:600 25px/1 var(--d);white-space:nowrap}
-.marka svg{width:38px;height:28px;fill:var(--lapis)}
+.marka svg{width:42px;height:42px;flex:none}
+.marka .zar{fill:var(--lapis);stroke:var(--lapis);stroke-width:1.4;stroke-linejoin:round}
+.marka .kenar{fill:none;stroke:var(--zemin);stroke-width:.95;stroke-linejoin:round}
+.marka text{font:800 7.6px var(--a);letter-spacing:-.3px;text-anchor:middle;fill:var(--zemin)}
 #nav{display:flex;flex:1;flex-wrap:nowrap;gap:0 2px}
 #nav a{flex:none;color:var(--yazi);text-decoration:none;padding:9px 7px;font-size:14.5px;white-space:nowrap;border-bottom:2px solid transparent}
 #nav a:hover{border-color:var(--cizgi)}
@@ -75,6 +78,11 @@ main:focus{outline:0}
 /* mühür */
 .muhur{flex:none;width:40px;height:40px;color:light-dark(var(--r),color-mix(in oklab,var(--r),#fff 52%))}
 .muhur.buyuk{width:92px;height:92px}
+img.muhur{object-fit:cover;object-position:50% 20%;border-radius:3px}
+.satir img.muhur{width:64px;height:80px}
+.portre{flex:none;margin:0;max-width:min(300px,42vw)}
+.portre img{display:block;max-width:100%;max-height:270px;border-radius:3px}
+.portre figcaption{font-size:13px;color:var(--soluk);margin-top:6px}
 
 /* harita çizimi */
 .hrt{display:block;background:var(--deniz)}

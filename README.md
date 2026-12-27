@@ -49,6 +49,19 @@ Metin.
 | `vendor-dagre.min.js` | ağaç yerleşimi, [dagre](https://github.com/dagrejs/dagre) (MIT) |
 | `fonts/` | Grenze Gotisch, Literata, Commissioner (SIL OFL) |
 
+## Görsel ekleme
+
+1. Görseli `gorseller/` klasörüne maddenin kimliğiyle koyun: `gorseller/elminster.jpg`. Kimlik, madde adresinin son bölümüdür (`#/kisiler/elminster`). JPG, PNG ve WebP olur; 600-800 piksel genişlik yeterlidir.
+2. Çizeri ve kaynağı `gorseller/kaynaklar.json` dosyasına yazın:
+
+```json
+{ "elminster": { "cizer": "Çizerin adı", "kaynak": "https://..." } }
+```
+
+3. `python3 build.py` çalıştırın. Görsel madde sayfasında, listelerde ve aramada görünür; görseli olmayan madde mührünü korur.
+
+Hayran çizimleri için çizerden izin alın.
+
 ## Yazım tercihleri
 
 - Yıllar **VH** (Vadi Hesabı, İngilizce kaynaklarda DR) ile yazılır; eksi yıllar takvimin başlangıcından öncedir. `~` yaklaşık demektir.

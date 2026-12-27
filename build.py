@@ -44,6 +44,21 @@ for h in veri["hukumdarlar"]:
         if r[1] and r[1] not in idler:
             sys.exit(f"hukumdarlar.json: bilinmeyen kimlik {r[1]}")
 
+# --- görseller: gorseller/<kimlik>.jpg|png|webp ; çizer ve kaynak gorseller/kaynaklar.json içinde ---
+kaynak = json.loads(oku("gorseller", "kaynaklar.json"))
+maddeler = {m["id"]: m for t in TUR for m in veri[t]}
+for dosya in sorted(os.listdir(os.path.join(KOK, "gorseller"))):
+    kimlik, uz = os.path.splitext(dosya)
+    if uz.lower() not in (".jpg", ".jpeg", ".png", ".webp"):
+        continue
+    if kimlik not in maddeler:
+        print(f"UYARI: gorseller/{dosya} hiçbir maddeyle eşleşmiyor")
+        continue
+    k = kaynak.get(kimlik, {})
+    if not k:
+        print(f"UYARI: {dosya} için kaynaklar.json içinde çizer/kaynak yok")
+    maddeler[kimlik]["gorsel"] = {"src": "gorseller/" + dosya, **k}
+
 js = json.dumps({t: veri[t] for t in TUR}, ensure_ascii=False, separators=(",", ":"))
 open(os.path.join(KOK, "data", "veri.json"), "w", encoding="utf-8").write(js)
 
@@ -51,6 +66,11 @@ open(os.path.join(KOK, "data", "veri.json"), "w", encoding="utf-8").write(js)
 css = re.sub(r"url\((fonts/[^)]+)\)", lambda m: "url(data:font/woff2;base64," + base64.b64encode(
     open(os.path.join(KOK, m[1]), "rb").read()).decode() + ")", oku("style.css"))
 html = oku("index.html").replace('<link rel="stylesheet" href="style.css">', "<style>\n" + css + "\n</style>")
+for m in maddeler.values():
+    if "gorsel" in m:
+        yol = m["gorsel"]["src"]
+        tip = {"jpg": "jpeg"}.get(yol.rsplit(".", 1)[1].lower(), yol.rsplit(".", 1)[1].lower())
+        m["gorsel"]["src"] = f"data:image/{tip};base64," + base64.b64encode(open(os.path.join(KOK, yol), "rb").read()).decode()
 gom = json.dumps(veri, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 html = html.replace('<script src="vendor-dagre.min.js"></script>', f"<script>window.FR_VERI={gom};</script>\n" + '<script src="vendor-dagre.min.js"></script>')
 html = re.sub(r'<script src="([^"]+)"></script>', lambda m: "<script>\n" + oku(m[1]).replace("</script", "<\\/script") + "\n</script>", html)

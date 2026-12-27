@@ -34,6 +34,7 @@ const durum = {};
 
 // Her madde için kimliğinden türetilen, değişmeyen bir yıldız mührü
 function muhur(m, buyuk) {
+  if (m.gorsel && !buyuk) return `<img class="muhur" src="${m.gorsel.src}" alt="" loading="lazy">`;
   let h = 2166136261; for (const c of m.id + m._t) h = Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0;
   const n = 5 + h % 7, ad = Math.max(2, Math.min(Math.floor((n - 1) / 2), 2 + (h >>> 5) % 4)), don = (h >>> 9) % 60;
   const p = (r, i) => { const a = (don + i * 360 / n) * Math.PI / 180; return `${(24 + r * Math.cos(a)).toFixed(1)} ${(24 + r * Math.sin(a)).toFixed(1)}`; };
@@ -42,6 +43,12 @@ function muhur(m, buyuk) {
   return `<svg class="muhur${buyuk ? " buyuk" : ""}" style="--r:${BOLUM[m._t].renk}" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="${16 + (h >>> 18) % 2 * 7}"/><path d="${y}"/>${nk}</svg>`;
 }
 
+// Madde başındaki görsel; yoksa mühür
+function portre(m) {
+  const g = m.gorsel; if (!g) return muhur(m, true);
+  const c = g.cizer ? `Çizen: ${g.kaynak ? `<a href="${esc(g.kaynak)}">${esc(g.cizer)}</a>` : esc(g.cizer)}` : g.kaynak ? `<a href="${esc(g.kaynak)}">Görselin kaynağı</a>` : "";
+  return `<figure class="portre"><img src="${g.src}" alt="${esc(m.ad)}">${c ? `<figcaption>${c}</figcaption>` : ""}</figure>`;
+}
 async function yukle() {
   if (window.FR_VERI) return window.FR_VERI;
   const al = async p => { const r = await fetch(p); if (!r.ok) throw Error(p); return r.json(); };
@@ -176,7 +183,7 @@ function madde(m) {
   const agac = D.soylar.agaclar.filter(a => a.kisi.some(k => k.startsWith(m.id + "|")));
   const yer = m.harita ? m : m._t === "olaylar" ? D.yerler.find(y => y.harita && y.ad === m.alan["Yer"]) : null;
   const alan = Object.entries(m.alan);
-  $("#app").innerHTML = `<article><header class="mbas"><div class="sar">${muhur(m, true)}<div><p class="iz"><a href="#/${m._t}">${BOLUM[m._t].ad}</a> / ${esc(m.grup)}</p><h1>${esc(m.ad)}</h1><p class="dig">${esc(m.diger)}</p></div></div></header>
+  $("#app").innerHTML = `<article><header class="mbas"><div class="sar">${portre(m)}<div><p class="iz"><a href="#/${m._t}">${BOLUM[m._t].ad}</a> / ${esc(m.grup)}</p><h1>${esc(m.ad)}</h1><p class="dig">${esc(m.diger)}</p></div></div></header>
   <div class="sar mgov"><div><div class="yazi">${metin}</div>
     <nav class="onson" aria-label="Komşu maddeler">${sirali[i - 1] ? `<a href="${link(sirali[i - 1])}"><span>Önceki</span>${esc(sirali[i - 1].ad)}</a>` : "<i></i>"}${sirali[i + 1] ? `<a href="${link(sirali[i + 1])}"><span>Sonraki</span>${esc(sirali[i + 1].ad)}</a>` : "<i></i>"}</nav></div>
   <aside class="yan">${alan.length ? `<section><h2>Künye</h2><dl>${alan.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${bagla(v, m, new Set())}</dd>`).join("")}</dl></section>` : ""}
