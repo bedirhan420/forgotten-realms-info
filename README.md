@@ -2,7 +2,8 @@
 
 Dungeons & Dragons'ın Forgotten Realms (Unutulmuş Diyarlar) evreni ve Faerûn kıtası için tamamen Türkçe, etkileşimli bir ansiklopedi. [middle-earth-info](https://github.com/bedirhan420/middle-earth-info) projesinin kardeşidir.
 
-- **338 madde:** kişiler, tanrılar, halklar, yerler, örgütler, olaylar, eserler, yaratıklar ve kavramlar. Metinlerdeki adlar kendiliğinden ilgili maddeye bağlanır; her maddede onu anan öteki maddeler listelenir.
+- **384 madde:** kişiler, tanrılar, halklar, sınıflar, yerler, örgütler, olaylar, eserler, yaratıklar, kavramlar ve oyun kuralları. Metinlerdeki adlar kendiliğinden ilgili maddeye bağlanır; her maddede onu anan öteki maddeler listelenir.
+- **Sınıflar ve kurallar:** 2024 kurallarına (SRD 5.2.1) göre 13 sınıfın özellikleri ve alt sınıfları; yetenek puanları, AC, d20 testleri, durumlar, büyü yuvaları ve öteki oyun kavramları.
 - **Harita:** yakınlaştırılabilen şematik Faerûn çizimi, 70 yer ve üzerinde geçen olaylar.
 - **Soy ağaçları:** tanrı aileleri, Do'Urden ve Baenre haneleri, Yedi Kız Kardeş, Obarskyr, Battlehammer, Bhaal'ın çocukları, Tanthul.
 - **Hükümdarlar:** Cormyr, Waterdeep, Mithral Hall, Thay ve başka makamların listeleri.
@@ -38,6 +39,8 @@ Giriş paragrafı.
 Metin.
 ```
 
+Bir bölümde her satırı `|` ile başlatırsanız tablo olur; ilk satır başlıktır. `**kalın**` da kullanılabilir.
+
 İki özel alan vardır: yerlerde `Harita: x,y,tür` (tür: kent, kasaba, kale, harabe, yeralti, bolge, doga), olaylarda sıralama için `Yıl: 1358`.
 
 | Dosya | İçerik |
@@ -71,5 +74,7 @@ Hayran çizimleri için çizerden izin alın.
 ## Yasal not
 
 Unutulmuş Diyarlar Ansiklopedisi is unofficial Fan Content permitted under the [Fan Content Policy](https://company.wizards.com/en/legal/fancontentpolicy). Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.
+
+This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode. Kurallar Türkçeye çevrilmiş ve özetlenmiştir.
 
 Resmî olmayan, kâr amacı gütmeyen bir hayran projesidir. Metinler özgün Türkçe özetlerdir; harita, simgeler ve çizimler bu site için yapılmıştır.

@@ -2,15 +2,18 @@ const BOLUM = {
   kisiler: { ad: "Kişiler", tek: "Kişi", renk: "#96283a", ac: "Büyücüler, krallar, kaçaklar ve sevilen kötüler.", f2: ["Irk", m => (m.alan["Irk"] || "").replace(/\s*\(.*/, "")] },
   tanrilar: { ad: "Tanrılar", tek: "Tanrı", renk: "#9a6a12", ac: "Dualara yanıt verenler, ölenler ve geri dönenler.", f2: ["Yönelim", m => (m.alan["Yönelim"] || "").replace(/\s*\(.*/, "")] },
   irklar: { ad: "Halklar", tek: "Halk", renk: "#2f6f56", ac: "Elflerden githyankilere, Faerûn'da yaşayanlar." },
+  siniflar: { ad: "Sınıflar", tek: "Sınıf", renk: "#8a3a6b", ac: "Barbardan mucide on üç sınıf, özellikleri ve alt sınıfları." },
   yerler: { ad: "Yerler", tek: "Yer", renk: "#234a80", ac: "Kentler, ülkeler, yıkıntılar ve yerin altı.", f2: ["Bölge", m => m.alan["Bölge"]] },
   orgutler: { ad: "Örgütler", tek: "Örgüt", renk: "#5b3f8c", ac: "Gizli ağlar, şövalyeler, loncalar ve tarikatlar." },
   olaylar: { ad: "Olaylar", tek: "Olay", renk: "#a34a16", ac: "Dünyayı değiştiren savaşlar ve felaketler, sırasıyla." },
   eserler: { ad: "Eserler", tek: "Eser", renk: "#12707a", ac: "Adı olan silahlar, taçlar ve uğursuz kitaplar." },
   yaratiklar: { ad: "Yaratıklar", tek: "Yaratık", renk: "#6b6a1c", ac: "Ejderhalar, zihin yarıcılar ve karanlıkta bekleyenler." },
-  kavramlar: { ad: "Kavramlar", tek: "Kavram", renk: "#4a5a70", ac: "Dokuma, düzlemler, takvim ve gündelik yaşam." }
+  kavramlar: { ad: "Kavramlar", tek: "Kavram", renk: "#4a5a70", ac: "Dokuma, düzlemler, takvim ve gündelik yaşam." },
+  kurallar: { ad: "Kurallar", tek: "Kural", renk: "#2b6a8f", ac: "Yetenek puanı, AC, kurtarma atışı, büyü yuvası: oyunun dili." }
 };
 const ARAC = { harita: "Harita", soylar: "Soy ağaçları", hukumdarlar: "Hükümdarlar", takvim: "Takvim" };
 const YOLLAR = [
+  ["D&D'ye yeni başlıyorum", "Kuralların temelinden ilk karakterinize kadar.", ["dnd-nedir", "d20-testi", "yetenekler", "zirh-sinifi", "sinif-secimi", "karakter-yaratma"]],
   ["Baldur's Gate 3'ten geliyorum", "Oyunda duyduğunuz adların arkasındaki yüzyılları öğrenin.", ["mutlak-krizi", "bhaal", "karsusun-deliligi", "shar", "baldurs-gate", "withers"]],
   ["Drizzt kitaplarını okuyorum", "Buzyeli Vadisi'nden Menzoberranzan'a uzanan dostluk.", ["drizzt", "menzoberranzan", "zaknafein", "companions", "mithral-hall", "obould"]],
   ["Dünyanın tarihini merak ediyorum", "Büyünün neden defalarca çöktüğünü adım adım izleyin.", ["dokuma", "netheril", "sikintilar-cagi", "buyu-vebasi", "ikinci-yarilma", "vadi-hesabi"]],
@@ -27,10 +30,21 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": 
 const duz = s => String(s ?? "").toLocaleLowerCase("tr").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ı/g, "i").replace(/[’']/g, "").replace(/\s+/g, " ").trim();
 const link = m => `#/${m._t}/${m.id}`;
 const kir = (s, n) => s.length > n ? s.slice(0, n).replace(/\s+\S*$/, "").replace(/[.,;:]+$/, "") + "…" : s;
-const oz = (m, n = 150) => kir(m.metin.replace(/^## .*$/gm, "").replace(/\s+/g, " ").trim(), n);
+const oz = (m, n = 150) => kir(sade(m), n);
+const sade = m => m.metin.replace(/^(?:##|\|).*$/gm, "").replace(/\*\*/g, "").replace(/\s+/g, " ").trim();
 const kisaYil = o => o.alan["Tarih"].split(/[,;]/)[0].replace(/ ile .*| arası.*/, "").replace(/ dolayları/, "").replace(/^VH −/, "VH −");
 let D = {}; const BY = {}, BUL = {}; let RE, ADLAR = new Map();
 const durum = {};
+
+// Kişilerin "Sınıf" alanında geçen sözcükler hangi sınıfa bağlanır
+const SINIF = { barbar: "barbar", ozan: "ozan", rahip: "rahip", rahibe: "rahip", rahibesi: "rahip", rahibi: "rahip", druid: "druid", "savaşçı": "savasci", "dövüşçü": "savasci", "keşiş": "kesis", paladin: "paladin", paladini: "paladin", korucu: "korucu", "düzenbaz": "duzenbaz", "hırsız": "duzenbaz", "suikastçı": "duzenbaz", warlock: "sozlesmeli", "büyücü": "buyucu" };
+const SRE = new RegExp(`(?<!\\p{L})(?:${Object.keys(SINIF).join("|")})(?!\\p{L})`, "giu");
+const sinifBagla = s => esc(s).replace(SRE, x => `<a href="#/siniflar/${SINIF[x.toLocaleLowerCase("tr")]}">${x}</a>`);
+const sinifKisileri = m => D.kisiler.filter(k => [...(k.alan["Sınıf"] || "").matchAll(SRE)].some(x => SINIF[x[0].toLocaleLowerCase("tr")] === m.id));
+// Oyun terimleri yalnızca oyun sayfalarında bağlanır, evren maddelerinde değil
+const OYUN = new Set(["siniflar", "kurallar"]);
+const KURAL = { "Zırh Sınıfı": "zirh-sinifi", "AC": "zirh-sinifi", "DC": "zorluk-derecesi", "yetkinlik bonusu": "yetkinlik", "yetkinlik bonusunu": "yetkinlik", "yetkinlik bonusunuzu": "yetkinlik", "avantaj": "avantaj", "dezavantaj": "avantaj", "konsantrasyon": "konsantrasyon", "Konsantrasyon": "konsantrasyon", "kurtarma atışı": "kurtarma", "Kurtarma atışı": "kurtarma", "büyü yuvası": "buyu-yuvalari", "Yaban Biçimi": "druid", "uzun dinlenmede": "dinlenme", "kısa dinlenmede": "dinlenme", "kısa dinlenme": "dinlenme", "fırsat saldırısı": "tur", "bonus aksiyon": "tur", "bonus aksiyonla": "tur", "Bonus aksiyonla": "tur", "feat": "featler", "inisiyatif": "inisiyatif", "İnisiyatifte": "inisiyatif", "Beceriler": "beceriler", "beceri": "beceriler", "kritik vuruşa": "saldiri", "direnç": "saldiri", "DM": "dm", "d20": "zarlar", "silah ustalığı": "silah-ustaligi", "Silah Ustalığı": "silah-ustaligi", "Tanrılar": null, "Karakter": null };
+const uygun = (h, m) => h && h !== m && (!OYUN.has(h._t) || (m && OYUN.has(m._t)));
 
 // Her madde için kimliğinden türetilen, değişmeyen bir yıldız mührü
 function muhur(m, buyuk) {
@@ -58,19 +72,20 @@ async function yukle() {
 function hazirla() {
   for (const t in BOLUM) { BY[t] = {}; D[t].forEach(m => { m._t = t; BY[t][m.id] = BUL[m.id] = m; m._ara = duz(m.ad + " " + m.diger); m._met = duz(m.metin + " " + Object.values(m.alan).join(" ")); }); }
   BUL.withers = BUL.jergal; BUL.zaknafein = BY.kisiler.zaknafein;
-  for (const t in BOLUM) D[t].forEach(m => { if (!AYIN.has(m.id) && !ADLAR.has(m.ad)) ADLAR.set(m.ad, m); });
+  for (const t in BOLUM) D[t].forEach(m => { if (t !== "siniflar" && !AYIN.has(m.id) && !ADLAR.has(m.ad)) ADLAR.set(m.ad, m); });
   KISA.forEach(i => { const m = BUL[i], k = m.ad.split(" ")[0]; if (!ADLAR.has(k)) ADLAR.set(k, m); });
   for (const k in TAKMA) ADLAR.set(k, TAKMA[k] ? BUL[TAKMA[k]] : null);
+  for (const k in KURAL) if (!ADLAR.has(k)) ADLAR.set(k, KURAL[k] ? BUL[KURAL[k]] : null);
   const a = [...ADLAR.keys()].sort((x, y) => y.length - x.length).map(s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
   RE = new RegExp(`(?<![\\p{L}\\p{N}])(?:${a.join("|")})(?![\\p{L}\\p{N}])`, "gu");
   // geri bağlantılar
-  for (const t in BOLUM) D[t].forEach(m => { m._gelen = m._gelen || new Set(); (m.metin + "\n" + Object.values(m.alan).join("\n")).replace(RE, s => { const h = ADLAR.get(s); if (h && h !== m) (h._gelen = h._gelen || new Set()).add(m); return s; }); });
+  for (const t in BOLUM) D[t].forEach(m => { m._gelen = m._gelen || new Set(); (m.metin + "\n" + Object.values(m.alan).join("\n")).replace(RE, s => { const h = ADLAR.get(s); if (uygun(h, m)) (h._gelen = h._gelen || new Set()).add(m); return s; }); });
 }
 // Metindeki adları ilk geçtikleri yerde maddeye bağlar
 function bagla(s, m, gorulen) {
   let son = 0, o = "";
   for (const e of s.matchAll(RE)) {
-    const h = ADLAR.get(e[0]); if (!h || h === m || gorulen.has(h)) continue;
+    const h = ADLAR.get(e[0]); if (!uygun(h, m) || gorulen.has(h)) continue;
     gorulen.add(h); o += esc(s.slice(son, e.index)) + `<a href="${link(h)}">${esc(e[0])}</a>`; son = e.index + e[0].length;
   }
   return o + esc(s.slice(son));
@@ -138,9 +153,9 @@ function anaSayfa() {
 }
 
 function satir(m, k) {
-  const ku = m._t === "kisiler" ? [m.alan["Irk"], m.alan["Sınıf"]].filter(Boolean).join(", ") : m._t === "tanrilar" ? m.alan["Alanı"] : m._t === "olaylar" ? m.alan["Tarih"] : m.grup;
+  const ku = m._t === "kisiler" ? [m.alan["Irk"], m.alan["Sınıf"]].filter(Boolean).join(", ") : m._t === "tanrilar" ? m.alan["Alanı"] : m._t === "olaylar" ? m.alan["Tarih"] : m._t === "siniflar" ? `${m.alan["Ana yetenek"]}, can zarı ${m.alan["Can zarı"]}` : m.grup;
   let o = oz(m, 160);
-  if (k) { const s = m.metin.replace(/^## .*$/gm, "").replace(/\s+/g, " "), c = s.split(/(?<=[.!?]) /).find(x => duz(x).includes(k)); if (c) o = kir(c, 190); }
+  if (k) { const s = sade(m), c = s.split(/(?<=[.!?]) /).find(x => duz(x).includes(k)); if (c) o = kir(c, 190); }
   return `<a class="satir" href="${link(m)}">${muhur(m)}<div><h3>${esc(m.ad)}</h3><p class="kunye">${k ? BOLUM[m._t].tek + ", " : ""}${esc(ku)}</p><p class="oz">${esc(o)}</p></div></a>`;
 }
 function zaman(l) {
@@ -149,19 +164,19 @@ function zaman(l) {
   return `<p class="lej">${Object.entries(R).map(([a, r]) => `<span><i style="background:${r}"></i>${a}</span>`).join("")}</p>` + CAGLAR.map(([b, a, ac], i) => { const c = l.filter(o => o.yil >= b && o.yil < (CAGLAR[i + 1]?.[0] ?? 1e9)); return c.length ? `<section class="cag"><h2>${a}</h2><p>${ac}</p><ol>${c.map(o => `<li><a href="${link(o)}"><time>${esc(kisaYil(o))}</time><i style="--renk:${R[o.grup]}"></i><div><h3>${esc(o.ad)}</h3><p>${esc(oz(o, 150))}</p></div></a></li>`).join("")}</ol></section>` : ""; }).join("");
 }
 function liste(t) {
-  const B = BOLUM[t], S = durum[t] || (durum[t] = { q: "", g: new Set(), h: new Set(), s: "az", z: t === "olaylar" });
+  const B = BOLUM[t], S = durum[t] || (durum[t] = { q: "", g: new Set(), h: new Set(), s: OYUN.has(t) ? "sira" : "az", z: t === "olaylar" });
   const say = f => { const c = {}; D[t].forEach(m => { const v = f(m); if (v) c[v] = (c[v] || 0) + 1; }); return Object.entries(c).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "tr")); };
   const kume = (ad, l, set, k) => `<fieldset><legend class="sr">${ad}</legend><h2>${ad}</h2><div class="kume">${l.map(([v, n]) => `<button class="sec-l" data-${k}="${esc(v)}" aria-pressed="${set.has(v)}">${esc(v)}<span>${n}</span></button>`).join("")}</div></fieldset>`;
   $("#app").innerHTML = `<section class="sbas"><div class="sar"><h1>${B.ad}</h1><p>${B.ac}</p></div></section><div class="sar izgara">
     <aside class="suz"><label class="et" for="lq">Bu bölümde ara</label><input type="search" id="lq" value="${esc(S.q)}">
-    <label class="et" for="ls">Sıralama</label><select id="ls"><option value="az">A'dan Z'ye</option><option value="za">Z'den A'ya</option><option value="uz">En ayrıntılı önce</option><option value="bag">En çok anılan önce</option></select>
+    <label class="et" for="ls">Sıralama</label><select id="ls">${OYUN.has(t) ? `<option value="sira">Önerilen sıra</option>` : ""}<option value="az">A'dan Z'ye</option><option value="za">Z'den A'ya</option><option value="uz">En ayrıntılı önce</option><option value="bag">En çok anılan önce</option></select>
     ${kume("Grup", say(m => m.grup), S.g, "g")}${B.f2 ? kume(B.f2[0], say(B.f2[1]).slice(0, 12), S.h, "h") : ""}</aside>
     <div><div class="sonuc"><span id="ln" role="status"></span>${t === "olaylar" ? `<div class="gor" role="group" aria-label="Görünüm"><button data-z="1" aria-pressed="${S.z}">Zaman çizgisi</button><button data-z="" aria-pressed="${!S.z}">Liste</button></div>` : ""}</div><div id="lc"></div></div></div>`;
   $("#ls").value = S.s;
   const ciz = () => {
     const k = duz(S.q), l = D[t].filter(m => (!k || m._ara.includes(k) || m._met.includes(k)) && (!S.g.size || S.g.has(m.grup)) && (!S.h.size || S.h.has(B.f2[1](m))));
     const az = (a, b) => a.ad.replace(/^The /, "").localeCompare(b.ad.replace(/^The /, ""), "tr");
-    l.sort({ az, za: (a, b) => az(b, a), uz: (a, b) => b.metin.length - a.metin.length, bag: (a, b) => b._gelen.size - a._gelen.size }[S.s]);
+    if (S.s !== "sira") l.sort({ az, za: (a, b) => az(b, a), uz: (a, b) => b.metin.length - a.metin.length, bag: (a, b) => b._gelen.size - a._gelen.size }[S.s]);
     $("#ln").textContent = `${l.length} madde`;
     $("#lc").innerHTML = !l.length ? `<div class="bos"><p>Bu seçimlere uyan madde yok.</p><p style="margin-top:12px"><button class="dug" id="tem">Seçimleri temizle</button></p></div>` : S.z ? zaman(l) : `<div class="satirlar">${l.map(m => satir(m)).join("")}</div>`;
     const c = $("#tem"); if (c) c.onclick = () => { S.q = ""; S.g.clear(); S.h.clear(); liste(t); };
@@ -175,21 +190,30 @@ function liste(t) {
   ciz();
 }
 
+// Paragraf ya da | ile yazılmış tablo
+function govde(r, m, g) {
+  const kalin = s => bagla(s, m, g).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+  if (!r[0].startsWith("|")) return `<p>${kalin(r.join(" "))}</p>`;
+  const h = r.map(x => x.trim().replace(/^\||\|$/g, "").split("|").map(c => c.trim())), en = h[0].length;
+  return `<div class="tab" tabindex="0" role="region" aria-label="Tablo"><table${en > 6 ? ' class="dar"' : ""}><thead><tr>${h[0].map(c => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>${h.slice(1).map(s => `<tr>${s.map((c, i) => i ? `<td>${kalin(c)}</td>` : `<th scope="row">${esc(c)}</th>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+}
 function madde(m) {
   const g = new Set(), l = D[m._t], sirali = m._t === "olaylar" ? l.slice().sort((a, b) => a.yil - b.yil) : l.filter(x => x.grup === m.grup), i = sirali.indexOf(m);
-  const metin = m.metin.split(/\n\s*\n|\n(?=## )/).map(p => { p = p.trim(); if (!p.startsWith("## ")) return `<p>${bagla(p, m, g)}</p>`; const [h, ...r] = p.slice(3).split("\n"); return `<h2>${esc(h)}</h2>` + (r.length ? `<p>${bagla(r.join(" "), m, g)}</p>` : ""); }).join("");
+  const metin = m.metin.split(/\n\s*\n|\n(?=## )/).map(p => { p = p.trim(); if (!p.startsWith("## ")) return govde(p.split("\n"), m, g); const [h, ...r] = p.slice(3).split("\n"); return `<h2>${esc(h)}</h2>` + (r.length ? govde(r, m, g) : ""); }).join("");
   const gelen = [...m._gelen].filter(x => !g.has(x)).sort((a, b) => a.ad.localeCompare(b.ad, "tr"));
   const olay = D.olaylar.filter(o => o !== m && (o._gelen.has(m) || m._gelen.has(o))).sort((a, b) => a.yil - b.yil);
+  const unlu = m._t === "siniflar" ? sinifKisileri(m) : [];
   const agac = D.soylar.agaclar.filter(a => a.kisi.some(k => k.startsWith(m.id + "|")));
   const yer = m.harita ? m : m._t === "olaylar" ? D.yerler.find(y => y.harita && y.ad === m.alan["Yer"]) : null;
   const alan = Object.entries(m.alan);
   $("#app").innerHTML = `<article><header class="mbas"><div class="sar">${portre(m)}<div><p class="iz"><a href="#/${m._t}">${BOLUM[m._t].ad}</a> / ${esc(m.grup)}</p><h1>${esc(m.ad)}</h1><p class="dig">${esc(m.diger)}</p></div></div></header>
   <div class="sar mgov"><div><div class="yazi">${metin}</div>
     <nav class="onson" aria-label="Komşu maddeler">${sirali[i - 1] ? `<a href="${link(sirali[i - 1])}"><span>Önceki</span>${esc(sirali[i - 1].ad)}</a>` : "<i></i>"}${sirali[i + 1] ? `<a href="${link(sirali[i + 1])}"><span>Sonraki</span>${esc(sirali[i + 1].ad)}</a>` : "<i></i>"}</nav></div>
-  <aside class="yan">${alan.length ? `<section><h2>Künye</h2><dl>${alan.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${bagla(v, m, new Set())}</dd>`).join("")}</dl></section>` : ""}
+  <aside class="yan">${alan.length ? `<section><h2>Künye</h2><dl>${alan.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${m._t === "kisiler" && k === "Sınıf" ? sinifBagla(v) : bagla(v, m, new Set())}</dd>`).join("")}</dl></section>` : ""}
     ${yer ? `<section><h2>Haritada</h2><svg class="hrt" viewBox="${yer.harita[0] - 160} ${yer.harita[1] - 105} 320 210" role="img" aria-label="${esc(yer.ad)} haritada">${HRT.cizim()}${HRT.yer(yer).replace("yer sabit", "yer secili").replace('tabindex="0" role="link"', "")}</svg><a href="#/harita/${yer.id}">Büyük haritada göster</a></section>` : ""}
     ${agac.length ? `<section><h2>Soy ağacı</h2><ul class="tek">${agac.map(a => `<li><a href="#/soylar/${a.id}">${esc(a.ad)}</a></li>`).join("")}</ul></section>` : ""}
     ${olay.length ? `<section><h2>İlgili olaylar</h2><ul class="tek">${olay.slice(0, 10).map(o => `<li><a href="${link(o)}">${esc(o.ad)}</a> <span class="yil">${esc(kisaYil(o))}</span></li>`).join("")}</ul></section>` : ""}
+    ${unlu.length ? `<section><h2>Bu sınıftan ünlüler</h2><ul>${unlu.map(x => `<li><a href="${link(x)}">${esc(x.ad)}</a></li>`).join("")}</ul></section>` : ""}
     ${gelen.length ? `<section><h2>Bu maddeyi ananlar</h2><ul>${gelen.slice(0, 30).map(x => `<li><a href="${link(x)}">${esc(x.ad)}</a></li>`).join("")}</ul></section>` : ""}</aside></div></article>`;
 }
 function aramaSayfa(q) {

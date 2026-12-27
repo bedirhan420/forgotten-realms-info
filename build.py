@@ -2,7 +2,7 @@
 import base64, json, os, re, sys
 
 KOK = os.path.dirname(os.path.abspath(__file__))
-TUR = ["kisiler", "tanrilar", "irklar", "yerler", "orgutler", "olaylar", "eserler", "yaratiklar", "kavramlar"]
+TUR = ["kisiler", "tanrilar", "irklar", "siniflar", "yerler", "orgutler", "olaylar", "eserler", "yaratiklar", "kavramlar", "kurallar"]
 oku = lambda *p: open(os.path.join(KOK, *p), encoding="utf-8").read()
 
 
