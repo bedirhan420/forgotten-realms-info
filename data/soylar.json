@@ -1,0 +1,31 @@
+{
+ "agaclar":[
+  {"id":"seldarine","ad":"Elf ve drow tanrıları","not":"Corellon ile Araushnee'nin kopuşu, elflerle drowların kopuşunun da hikâyesidir.",
+   "kisi":["corellon|Corellon Larethian|Elflerin yaratıcısı","lolth|Lolth|Önceki adı Araushnee","sehanine|Sehanine Moonbow|Ay ve düşlerin tanrıçası","vhaeraun|Vhaeraun|Maskeli Lord","eilistraee|Eilistraee|Karanlık Bakire","selvetarm|Selvetarm|Lolth'un şampiyonu","zandilar|Zandilar|Dansçı; eski elf tanrıçası"],
+   "bag":["corellon+lolth>vhaeraun,eilistraee","vhaeraun+zandilar>selvetarm","corellon+sehanine>"]},
+  {"id":"buyu-tanricalari","ad":"Işık, karanlık ve büyü","not":"İkiz kız kardeşlerin savaşı büyüyü doğurdu. Aşağı doğru çizgiler burada hem doğumu hem görevin el değiştirmesini gösterir.",
+   "kisi":["selune|Selûne|Ay ve ışık","shar|Shar|Gece ve yitim","mystryl|Mystryl|İlk büyü tanrıçası, ö. VH −339","aylin|Dame Aylin|Selûne'nin kızı","mystra1|Mystra (ilk)|VH −339 – 1358","mystra|Mystra (Midnight)|VH 1358'den beri","alti|Yedi Kız Kardeş|Mystra'nın kızları","chauntea|Chauntea|Toprağın uyanışı"],
+   "bag":["selune+shar>mystryl,chauntea","selune>aylin","mystryl>mystra1","mystra1>alti,mystra"]},
+  {"id":"dourden","ad":"Do'Urden Hanesi","not":"Drizzt'in ailesi. Malice'in resmî eşi Rizzen'di, ama Drizzt'in babası Zaknafein'dir.",
+   "kisi":["malice|Malice Do'Urden|Matron, ö. ~VH 1340","zaknafein|Zaknafein|Silah ustası","rizzen|Rizzen|Resmî eş","briza|Briza|En büyük kız","vierna|Vierna|Drizzt'in öz ablası","maya|Maya|Kız","nalfein|Nalfein|Büyük oğul, ö. VH 1297","dinin|Dinin|Kardeşini öldüren","drizzt|Drizzt Do'Urden|d. VH 1297","catti-brie|Catti-brie|Drizzt'in eşi","brie|Briennelle Zaharina|d. ~VH 1488","bruenor|Bruenor Battlehammer|Catti-brie'nin üvey babası"],
+   "bag":["malice+zaknafein>vierna,drizzt","malice+rizzen>nalfein,dinin","malice>briza,maya","bruenor~>catti-brie","drizzt+catti-brie>brie"]},
+  {"id":"baenre","ad":"Baenre Hanesi","not":"Menzoberranzan'ın birinci hanesi. Yvonnel'in yirmi çocuğundan yalnızca en bilinenleri gösterilir.",
+   "kisi":["yvonnel|Yvonnel Baenre|Matron, ö. VH 1358","gromph|Gromph|Başbüyücü","triel|Triel|Sonraki matron","quenthel|Quenthel|Arach-Tinilith'in başı","blaer|Bladen'Kerst|Kız","dantrag|Dantrag|Silah ustası","berginyon|Berg'inyon|Kertenkele binicisi","jarlaxle|Jarlaxle|Gizli üçüncü oğul","sosumptu|Sos'Umptu|Tapınak bekçisi","liriel|Liriel|Gromph'un kızı","yvonnel2|Yvonnel II|Gromph'un kızı, Ebedi'nin adaşı","jeggred|Jeggred|Yarı iblis draegloth","minolin|Minolin Fey|Rahibe","sosdrielle|Sosdrielle Vandree|Büyücü"],
+   "bag":["yvonnel>gromph,triel,quenthel,blaer,sosumptu,dantrag,berginyon,jarlaxle","gromph+sosdrielle>liriel","gromph+minolin>yvonnel2","triel>jeggred"]},
+  {"id":"kizkardesler","ad":"Yedi Kız Kardeş","not":"Mystra, Elué'nin bedenini kullanarak yedi kız dünyaya getirdi. Doğum sırası soldan sağadır.",
+   "kisi":["dornal|Dornal Silverhand|Korucu","elue|Elué Shundar|Yarı elf büyücü","mystra|Mystra|Tanrıça","sylune|Syluné|En büyükleri","alustriel|Alustriel|Silverymoon'un hanımı","dove|Dove|Korucu","storm|Storm|Ozan","laeral|Laeral|Waterdeep'in Açık Lordu","simbul|Simbul (Alassra)|Aglarond kraliçesi","qilue|Qilué|Drow bedeninde doğan","khelben|Khelben Arunsun|Laeral'in eşi","florin|Florin Falconhand|Dove'un eşi","methrammar|Methrammar Aerasumé|Gümüş Hudutlar komutanı"],
+   "bag":["mystra+elue+dornal>sylune,alustriel,dove,storm,laeral,simbul,qilue","khelben+laeral>","florin+dove>","alustriel>methrammar"]},
+  {"id":"obarskyr","ad":"Obarskyr Hanedanı","not":"Cormyr tahtının son kuşakları. Aradaki pek çok kral atlanmıştır.",
+   "kisi":["ondeth|Ondeth Obarskyr|İlk yerleşimci","suzara|Suzara|Suzail'e adını verdi","faerlthann|Faerlthann|İlk kral, VH 26","rhigaerd|Rhigaerd II|ö. VH 1336","azoun-iv|Azoun IV|1336–1371","filfaeril|Filfaeril|Kraliçe","tanalasta|Tanalasta|ö. VH 1371","rowen|Rowen Cormaeril|Tanalasta'nın eşi","alusair|Alusair|Çelik Naibe","azoun5|Azoun V|d. VH 1371","foril|Foril I|Kral","irvel|Irvel|Suzail kuşatmasında öldü","ospra|Ospra Goldfeather|Kraliçe","raedra|Raedra|Kraliçe, VH 1486'dan beri","baerovus|Baerovus|Prens"],
+   "bag":["ondeth+suzara>faerlthann","faerlthann~>rhigaerd","rhigaerd>azoun-iv","azoun-iv+filfaeril>tanalasta,alusair","tanalasta+rowen>azoun5","azoun5>foril","foril>irvel","irvel+ospra>baerovus,raedra"]},
+  {"id":"battlehammer","ad":"Battlehammer Klanı","not":"Mithral Hall'un kralları ve Bruenor'un seçtiği aile.",
+   "kisi":["gandalug|Gandalug|Birinci ve Dokuzuncu Kral","garumn|Garumn|Altıncı Kral","bangor|Bangor|Yedinci Kral","bruenor|Bruenor|Sekizinci ve Onuncu Kral","catti-brie|Catti-brie|Evlatlık","wulfgar|Wulfgar|Evlatlık","beornegar|Beornegar|Elk Kabilesi","drizzt|Drizzt|Damat ve dost"],
+   "bag":["gandalug~>garumn","garumn>bangor","bangor>bruenor","bruenor~>catti-brie,wulfgar","beornegar>wulfgar","drizzt+catti-brie>"]},
+  {"id":"bhaal-soyu","ad":"Bhaal'ın çocukları","not":"Sayıları bilinmeyen Bhaalspawn'lardan adı duyulanlar.",
+   "kisi":["bhaal|Bhaal|Cinayet Tanrısı","abdel|Abdel Adrian|Gorion'un evlatlığı","gorion|Gorion|Büyüten","imoen|Imoen|Candlekeep'te büyüdü","sarevok|Sarevok Anchev|Demir Taht","viekang|Viekang|Son kardeş, ö. VH 1482","balthazar|Balthazar|Beşler'den keşiş","helena|Helena Anchev|Sarevok'un kızı","orin|Orin the Red|Bhaal'ın Seçilmişi"],
+   "bag":["bhaal>abdel,imoen,sarevok,viekang,balthazar","gorion~>abdel","sarevok>helena","helena~>orin"]},
+  {"id":"tanthul","ad":"Tanthul ailesi ve Shade prensleri","not":"Telamont'un on iki oğlundan hikâyelerde öne çıkanlar.",
+   "kisi":["telamont|Telamont Tanthul|En Yüce, ö. VH 1487","alashar|Alashar|Eşi","melegaunt|Melegaunt|Dönüşü hazırlayan","escanor|Escanor|En büyük oğul","rivalen|Rivalen|Shar'ın başrahibi","brennus|Brennus|Kâhin","clariburnus|Clariburnus|Komutan","lamorak|Lamorak|Komutan","yder|Yder|Savaşçı"],
+   "bag":["telamont+alashar>escanor,melegaunt,rivalen,brennus,clariburnus,lamorak,yder"]}
+ ]
+}
