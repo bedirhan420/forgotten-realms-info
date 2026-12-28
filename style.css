@@ -271,7 +271,7 @@ img.muhur{object-fit:cover;object-position:50% 20%;border-radius:3px}
 @media(max-width:900px){.tak{grid-template-columns:1fr}}
 
 .alt{margin-top:84px;border-top:1px solid var(--cizgi);background:var(--zemin2);padding:28px clamp(16px,3.5vw,40px) 40px;font-size:14px;color:var(--soluk)}
-.alt p{max-width:88ch;margin:0 auto 8px}.alt a{color:inherit}
+.alt p{max-width:88ch;margin:0 auto 8px}.alt a{color:inherit;overflow-wrap:anywhere}
 .alt.yok{display:none}
 
 /* simge açıklamaları */
