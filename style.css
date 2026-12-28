@@ -63,7 +63,7 @@ main:focus{outline:0}
 .gres a:hover,.gres a.sec{background:var(--zemin2)}
 .gres small{margin-left:auto;color:var(--soluk)}
 .gres p{padding:10px}
-.tema,.menuac{height:42px;min-width:42px;border:1px solid var(--cizgi);border-radius:4px;background:var(--kart);display:grid;place-items:center;padding:0 9px}
+.tema,.menuac{flex:none;white-space:nowrap;height:42px;min-width:42px;border:1px solid var(--cizgi);border-radius:4px;background:var(--kart);display:grid;place-items:center;padding:0 9px}
 .tema svg{width:22px}
 .menuac{display:none}
 @media(min-width:901px) and (max-width:1679px){:root{--ust:104px}.ust{flex-wrap:wrap;padding-bottom:0}#nav{order:5;flex-basis:100%;justify-content:space-between}#nav a:first-child{margin-left:-7px}}
@@ -73,7 +73,7 @@ main:focus{outline:0}
   #nav.acik{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
   #nav a{padding:12px 6px;font-size:16px}#nav .bol{display:none}
 }
-@media(max-width:560px){.marka span{display:none}}
+@media(max-width:560px){.marka span{display:none}.ust{gap:8px 10px}}
 
 /* mühür */
 .muhur{flex:none;width:44px;height:44px;color:light-dark(var(--r),color-mix(in oklab,var(--r),#fff 52%))}
